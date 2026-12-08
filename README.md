@@ -1,28 +1,34 @@
-# 💜 Lavender Finance
+# 💜 Lavender Finance – Income & Expense Tracker
 
-Lavender Finance is a simple and user-friendly Income and Expense Tracker website built using HTML, CSS, and JavaScript.
+## 📌 About
+Lavender Finance is a simple and user-friendly web application designed to manage daily income and expenses. It helps users track their financial activities through an interactive dashboard.
 
 ## ✨ Features
-
-- Dashboard to view total income, expenses, and balance.
-- Add new income and expense transactions.
-- Edit and delete transactions.
-- Search transactions by description or category.
-- Save transaction data using LocalStorage.
-- Simple and attractive lavender-themed design.
+- Dashboard / Home page
+- View total income, expenses, and balance
+- Add income and expense transactions
+- Edit and delete transactions
+- Search transactions by description or category
+- Store transaction data using LocalStorage
+- Lavender-themed user interface
 
 ## 🛠️ Technologies Used
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- Browser LocalStorage
 
-- HTML
-- CSS
-- JavaScript
-- LocalStorage
+## ⚙️ Technical Implementation
+- CRUD Operations
+- DOM Manipulation
+- Event Handling
+- JavaScript Array Methods
+- JSON Data Storage
+- Dynamic Content Updates
 
 ## 📂 Project Structure
-
 ```text
 Lavender-Finance/
-│
 ├── index.html
 ├── style.css
 ├── script.js
@@ -30,15 +36,20 @@ Lavender-Finance/
 ```
 
 ## 🚀 How to Run
-
-1. Download or clone this repository.
+1. Clone or download this repository.
 2. Open the project folder.
 3. Open `index.html` in your web browser.
-4. Start managing your income and expenses!
+4. Add and manage your transactions.
 
-## 💜 About
+## 💻 Requirements
+- Modern web browser
+- No backend server required
 
-Lavender Finance helps users track their daily income and expenses in a simple and organized way.
+## 🎯 Purpose
+To provide a simple and organized way to track personal income and expenses.
+
+## 👩‍💻 Developed With
+HTML, CSS, and JavaScript.
 
 ---
-**Developed using HTML, CSS, and JavaScript.**
+**Lavender Finance – Manage Your Money Easily! 💜**
